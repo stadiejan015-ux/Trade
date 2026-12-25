@@ -1,0 +1,1001 @@
+ticker,name,sector,mcap
+AAPL,Apple Inc.,Technologie,5020000000000.0
+GOOGL,Alphabet Inc.,Kommunikation,3600000000000.0
+MSFT,Microsoft Corporation,Technologie,3470000000000.0
+NVDA,NVIDIA Corporation,Technologie,3410000000000.0
+AMZN,"Amazon.com, Inc.",Zyklischer Konsum,2970000000000.0
+ANT,"Anthropic, PBC",Technologie,2150000000000.0
+SPCX,Space Exploration Technologies Corp.,Industrie,2109999999999.9998
+AVGO,Broadcom Inc.,Technologie,1910000000000.0
+META,"Meta Platforms, Inc.",Kommunikation,1880000000000.0
+TSM,Taiwan Semiconductor Manufacturing Company Limited,Technologie,1670000000000.0
+TSLA,"Tesla, Inc.",Zyklischer Konsum,1560000000000.0
+BRK.B,Berkshire Hathaway Inc.,Finanzen,1250000000000.0
+LLY,Eli Lilly and Company,Gesundheit,1200000000000.0
+WMT,Walmart Inc.,Basiskonsum,987510000000.0
+MU,"Micron Technology, Inc.",Technologie,859510000000.0
+V,Visa Inc.,Finanzen,843280000000.0
+JPM,JPMorgan Chase & Co.,Finanzen,827220000000.0
+AMD,"Advanced Micro Devices, Inc.",Technologie,796850000000.0
+XOM,ExxonMobil Holdings Corporation,Energie,653330000000.0
+SKHY,SK hynix Inc.,Technologie,633840000000.0
+JNJ,Johnson & Johnson,Gesundheit,620510000000.0
+MA,Mastercard Incorporated,Finanzen,597180000000.0
+CSCO,"Cisco Systems, Inc.",Technologie,525250000000.0
+ASML,ASML Holding N.V.,Technologie,518720000000.0
+ABBV,AbbVie Inc.,Gesundheit,517240000000.0
+PLTR,Palantir Technologies Inc.,Technologie,501560000000.0
+COST,Costco Wholesale Corporation,Basiskonsum,466770000000.0
+PANW,"Palo Alto Networks, Inc.",Technologie,411280000000.0
+CVX,Chevron Corporation,Energie,409240000000.0
+PG,The Procter & Gamble Company,Basiskonsum,409070000000.0
+KO,The Coca-Cola Company,Basiskonsum,404680000000.0
+ORCL,Oracle Corporation,Technologie,376860000000.0
+GE,GE Aerospace,Industrie,372130000000.0
+MRK,"Merck & Co., Inc.",Gesundheit,342320000000.0
+HD,"The Home Depot, Inc.",Zyklischer Konsum,331690000000.0
+BAC,Bank of America Corporation,Finanzen,327410000000.0
+UNH,UnitedHealth Group Incorporated,Gesundheit,313920000000.0
+INTC,Intel Corporation,Technologie,303330000000.0
+ANET,"Arista Networks, Inc.",Technologie,296320000000.0
+PM,Philip Morris International Inc.,Basiskonsum,287370000000.0
+RTX,RTX Corporation,Industrie,285240000000.0
+NVS,Novartis AG,Gesundheit,285060000000.0
+SHEL,Shell plc,Energie,276330000000.0
+AZN,AstraZeneca PLC,Gesundheit,276260000000.0
+TMO,Thermo Fisher Scientific Inc.,Gesundheit,269839999999.99997
+NFLX,"Netflix, Inc.",Kommunikation,269329999999.99997
+CAT,Caterpillar Inc.,Industrie,269190000000.0
+HSBC,HSBC Holdings plc,Finanzen,269000000000.0
+IBM,International Business Machines Corporation,Technologie,268920000000.00003
+TXN,Texas Instruments Incorporated,Technologie,268370000000.0
+CRWD,"CrowdStrike Holdings, Inc.",Technologie,267579999999.99997
+MS,Morgan Stanley,Finanzen,263620000000.0
+AMGN,Amgen Inc.,Gesundheit,257709999999.99997
+TM,Toyota Motor Corporation,Zyklischer Konsum,256380000000.0
+RY,Royal Bank of Canada,Finanzen,251720000000.0
+GS,"The Goldman Sachs Group, Inc.",Finanzen,245780000000.0
+WFC,Wells Fargo & Company,Finanzen,239670000000.0
+AMAT,"Applied Materials, Inc.",Technologie,234190000000.0
+SAP,SAP SE,Technologie,233700000000.0
+LIN,Linde plc,Grundstoffe,233330000000.0
+DIS,The Walt Disney Company,Kommunikation,232750000000.0
+SHOP,Shopify Inc.,Technologie,231560000000.0
+DELL,Dell Technologies Inc.,Technologie,230530000000.0
+LRCX,Lam Research Corporation,Technologie,223660000000.0
+GEV,GE Vernova Inc.,Industrie,214240000000.0
+VZ,Verizon Communications Inc.,Kommunikation,212580000000.0
+MUFG,"Mitsubishi UFJ Financial Group, Inc.",Finanzen,212420000000.0
+BABA,Alibaba Group Holding Limited,Zyklischer Konsum,212180000000.0
+AXP,American Express Company,Finanzen,205630000000.0
+MCD,McDonald's Corporation,Zyklischer Konsum,202580000000.0
+GILD,"Gilead Sciences, Inc.",Gesundheit,202580000000.0
+ARM,Arm Holdings plc,Technologie,197730000000.0
+WELL,Welltower Inc.,Immobilien,195730000000.0
+PEP,"PepsiCo, Inc.",Basiskonsum,195640000000.0
+BHP,BHP Group Limited,Grundstoffe,194450000000.0
+APH,Amphenol Corporation,Technologie,193760000000.0
+ABT,Abbott Laboratories,Gesundheit,187100000000.0
+C,Citigroup Inc.,Finanzen,185750000000.0
+BLK,"BlackRock, Inc.",Finanzen,185040000000.0
+TTE,TotalEnergies SE,Energie,184250000000.0
+TMUS,"T-Mobile US, Inc.",Kommunikation,183140000000.0
+KLAC,KLA Corporation,Technologie,180590000000.0
+TD,The Toronto-Dominion Bank,Finanzen,178200000000.0
+QCOM,QUALCOMM Incorporated,Technologie,176400000000.0
+NEE,"NextEra Energy, Inc.",Versorger,176070000000.0
+ADI,"Analog Devices, Inc.",Technologie,173440000000.0
+DE,Deere & Company,Industrie,172890000000.0
+UNP,Union Pacific Corporation,Industrie,172390000000.0
+NVO,Novo Nordisk A/S,Gesundheit,172230000000.0
+DHR,Danaher Corporation,Gesundheit,168490000000.0
+APP,AppLovin Corporation,Kommunikation,167530000000.0
+SCHW,The Charles Schwab Corporation,Finanzen,164900000000.0
+SAN,"Banco Santander, S.A.",Finanzen,164840000000.0
+T,AT&T Inc.,Kommunikation,164640000000.0
+COP,ConocoPhillips,Energie,161080000000.0
+SONY,Sony Group Corporation,Technologie,153300000000.0
+TJX,"The TJX Companies, Inc.",Zyklischer Konsum,152720000000.0
+PFE,Pfizer Inc.,Gesundheit,152240000000.0
+ISRG,"Intuitive Surgical, Inc.",Gesundheit,151930000000.0
+BUD,Anheuser-Busch InBev SA/NV,Basiskonsum,148710000000.0
+FTNT,"Fortinet, Inc.",Technologie,148510000000.0
+LMT,Lockheed Martin Corporation,Industrie,144330000000.0
+BX,Blackstone Inc.,Finanzen,143820000000.0
+HDB,HDFC Bank Limited,Finanzen,142880000000.0
+NET,"Cloudflare, Inc.",Technologie,142250000000.0
+MRVL,"Marvell Technology, Inc.",Technologie,140940000000.0
+UL,Unilever PLC,Basiskonsum,140840000000.0
+CB,Chubb Limited,Finanzen,138690000000.0
+STX,Seagate Technology Holdings plc,Technologie,137970000000.0
+SMFG,"Sumitomo Mitsui Financial Group, Inc.",Finanzen,137419999999.99998
+SPGI,S&P Global Inc.,Finanzen,136300000000.00002
+WDC,Western Digital Corporation,Technologie,134669999999.99998
+RIO,Rio Tinto Group,Grundstoffe,133669999999.99998
+PGR,The Progressive Corporation,Finanzen,133520000000.00002
+VRTX,Vertex Pharmaceuticals Incorporated,Gesundheit,133210000000.00002
+ACN,Accenture plc,Technologie,133150000000.0
+UBS,UBS Group AG,Finanzen,132220000000.0
+ETN,Eaton Corporation plc,Industrie,130259999999.99998
+PLD,"Prologis, Inc.",Immobilien,129039999999.99998
+MO,"Altria Group, Inc.",Basiskonsum,128780000000.0
+SNY,Sanofi,Gesundheit,128650000000.0
+BA,The Boeing Company,Industrie,128550000000.00002
+PDD,PDD Holdings Inc.,Zyklischer Konsum,128289999999.99998
+SPOT,Spotify Technology S.A.,Kommunikation,127750000000.0
+BBVA,"Banco Bilbao Vizcaya Argentaria, S.A.",Finanzen,126750000000.0
+MCK,McKesson Corporation,Gesundheit,126180000000.0
+IBN,ICICI Bank Limited,Finanzen,126010000000.0
+UBER,"Uber Technologies, Inc.",Technologie,125920000000.0
+ADP,"Automatic Data Processing, Inc.",Technologie,125370000000.0
+CRM,"Salesforce, Inc.",Technologie,124710000000.0
+BTI,British American Tobacco p.l.c.,Basiskonsum,124350000000.0
+LOW,"Lowe's Companies, Inc.",Zyklischer Konsum,123090000000.0
+SCCO,Southern Copper Corporation,Grundstoffe,121760000000.0
+SBUX,Starbucks Corporation,Zyklischer Konsum,121600000000.0
+PH,Parker-Hannifin Corporation,Industrie,120510000000.0
+MDT,Medtronic plc,Gesundheit,115600000000.0
+BMY,Bristol-Myers Squibb Company,Gesundheit,115550000000.0
+CME,CME Group Inc.,Finanzen,115240000000.0
+SYK,Stryker Corporation,Gesundheit,113820000000.0
+BKNG,Booking Holdings Inc.,Zyklischer Konsum,113790000000.0
+SO,The Southern Company,Versorger,113660000000.0
+MFG,"Mizuho Financial Group, Inc.",Finanzen,112400000000.0
+NEM,Newmont Corporation,Grundstoffe,112180000000.0
+BP,BP p.l.c.,Energie,110980000000.0
+ENB,Enbridge Inc.,Energie,109730000000.0
+ABNB,"Airbnb, Inc.",Zyklischer Konsum,108470000000.0
+HCA,"HCA Healthcare, Inc.",Gesundheit,107680000000.0
+EQIX,"Equinix, Inc.",Immobilien,106210000000.0
+SNOW,Snowflake Inc.,Technologie,106210000000.0
+REGN,"Regeneron Pharmaceuticals, Inc.",Gesundheit,105320000000.0
+MAR,"Marriott International, Inc.",Zyklischer Konsum,103890000000.0
+COF,Capital One Financial Corporation,Finanzen,103390000000.0
+CVS,CVS Health Corporation,Gesundheit,102910000000.0
+GD,General Dynamics Corporation,Industrie,102890000000.0
+BMO,Bank of Montreal,Finanzen,102490000000.0
+VLO,Valero Energy Corporation,Energie,101940000000.0
+MRSH,"Marsh & McLennan Companies, Inc.",Finanzen,101900000000.0
+ICE,"Intercontinental Exchange, Inc.",Finanzen,101650000000.0
+MRNA,"Moderna, Inc.",Gesundheit,101500000000.0
+DUK,Duke Energy Corporation,Versorger,100690000000.0
+PBR,Petróleo Brasileiro S.A. - Petrobras,Energie,100650000000.0
+PWR,"Quanta Services, Inc.",Industrie,100630000000.0
+MPC,Marathon Petroleum Corporation,Energie,99690000000.0
+SNDK,Sandisk Corporation,Technologie,99560000000.0
+HWM,Howmet Aerospace Inc.,Industrie,99350000000.0
+GSK,GSK plc,Gesundheit,98980000000.0
+CEG,Constellation Energy Corporation,Versorger,98680000000.0
+PSX,Phillips 66,Energie,98610000000.0
+UPS,"United Parcel Service, Inc.",Industrie,98030000000.0
+BNS,The Bank of Nova Scotia,Finanzen,97190000000.0
+CMCSA,Comcast Corporation,Kommunikation,97160000000.0
+MMM,3M Company,Industrie,96620000000.0
+WM,"Waste Management, Inc.",Industrie,96040000000.0
+BNY,The Bank of New York Mellon Corporation,Finanzen,95580000000.0
+CM,Canadian Imperial Bank of Commerce,Finanzen,94990000000.0
+AMT,American Tower Corporation,Immobilien,94740000000.0
+MSI,"Motorola Solutions, Inc.",Technologie,94030000000.0
+CNQ,Canadian Natural Resources Limited,Energie,93700000000.0
+WMB,"The Williams Companies, Inc.",Energie,93530000000.0
+GLW,Corning Incorporated,Technologie,92260000000.0
+EQNR,Equinor ASA,Energie,91320000000.0
+CSX,CSX Corporation,Industrie,91200000000.0
+CTAS,Cintas Corporation,Industrie,90690000000.0
+EMR,Emerson Electric Co.,Industrie,90260000000.0
+CVNA,Carvana Co.,Zyklischer Konsum,89990000000.0
+MNST,Monster Beverage Corporation,Basiskonsum,87150000000.0
+TT,Trane Technologies plc,Industrie,86970000000.0
+AEM,Agnico Eagle Mines Limited,Grundstoffe,86680000000.0
+ECL,Ecolab Inc.,Grundstoffe,86050000000.0
+JCI,Johnson Controls International plc,Industrie,85450000000.0
+SPG,"Simon Property Group, Inc.",Immobilien,84580000000.0
+KKR,KKR & Co. Inc.,Finanzen,84020000000.0
+ELV,"Elevance Health, Inc.",Gesundheit,83730000000.0
+MCO,Moody's Corporation,Finanzen,83710000000.0
+BAM,Brookfield Asset Management Ltd.,Finanzen,83700000000.0
+USB,U.S. Bancorp,Finanzen,83460000000.0
+SHW,The Sherwin-Williams Company,Grundstoffe,83300000000.0
+NOW,"ServiceNow, Inc.",Technologie,83300000000.0
+ING,ING Groep N.V.,Finanzen,82880000000.0
+RCL,Royal Caribbean Cruises Ltd.,Zyklischer Konsum,82770000000.0
+NOC,Northrop Grumman Corporation,Industrie,82720000000.0
+EPD,Enterprise Products Partners L.P.,Energie,82320000000.0
+NGG,National Grid plc,Versorger,81770000000.0
+ITUB,Itaú Unibanco Holding S.A.,Finanzen,81490000000.0
+ADBE,Adobe Inc.,Technologie,81460000000.0
+SNPS,"Synopsys, Inc.",Technologie,81010000000.0
+CP,Canadian Pacific Kansas City Limited,Industrie,81000000000.0
+MDLZ,"Mondelez International, Inc.",Basiskonsum,80870000000.0
+PNC,"The PNC Financial Services Group, Inc.",Finanzen,80550000000.0
+ITW,Illinois Tool Works Inc.,Industrie,79890000000.0
+HLT,Hilton Worldwide Holdings Inc.,Zyklischer Konsum,79500000000.0
+TRV,"The Travelers Companies, Inc.",Finanzen,79110000000.0
+RACE,Ferrari N.V.,Zyklischer Konsum,78910000000.0
+SU,Suncor Energy Inc.,Energie,78020000000.0
+MELI,"MercadoLibre, Inc.",Zyklischer Konsum,77560000000.0
+GM,General Motors Company,Zyklischer Konsum,77330000000.0
+DASH,"DoorDash, Inc.",Zyklischer Konsum,77320000000.0
+CDNS,"Cadence Design Systems, Inc.",Technologie,76720000000.0
+EOG,"EOG Resources, Inc.",Energie,76590000000.0
+CL,Colgate-Palmolive Company,Basiskonsum,76560000000.0
+E,Eni S.p.A.,Energie,75990000000.0
+AMX,"América Móvil, S.A.B. de C.V.",Kommunikation,75970000000.0
+KMI,"Kinder Morgan, Inc.",Energie,75880000000.0
+RSG,"Republic Services, Inc.",Industrie,75680000000.0
+BN,Brookfield Corporation Ltd.,Finanzen,75280000000.0
+INTU,Intuit Inc.,Technologie,74930000000.0
+NSC,Norfolk Southern Corporation,Industrie,74670000000.0
+HON,Honeywell International Inc.,Industrie,74410000000.0
+RELX,RELX PLC,Industrie,74030000000.0
+CNI,Canadian National Railway Company,Industrie,73880000000.0
+AJG,Arthur J. Gallagher & Co.,Finanzen,73510000000.0
+FCX,Freeport-McMoRan Inc.,Grundstoffe,73440000000.0
+ARGX,argenx SE,Gesundheit,73300000000.0
+FDX,FedEx Corporation,Industrie,72950000000.0
+NTES,"NetEase, Inc.",Kommunikation,71920000000.0
+ORLY,"O'Reilly Automotive, Inc.",Zyklischer Konsum,71920000000.0
+TRP,TC Energy Corporation,Energie,71690000000.0
+TGT,Target Corporation,Basiskonsum,71510000000.0
+VRT,Vertiv Holdings Co,Industrie,71450000000.0
+DDOG,"Datadog, Inc.",Technologie,71060000000.0
+TDG,TransDigm Group Incorporated,Industrie,70870000000.0
+URI,"United Rentals, Inc.",Industrie,70540000000.0
+MPWR,"Monolithic Power Systems, Inc.",Technologie,70000000000.0
+AON,Aon plc,Finanzen,69760000000.0
+CI,The Cigna Group,Gesundheit,69750000000.0
+SLB,SLB N.V.,Energie,69420000000.0
+COR,"Cencora, Inc.",Gesundheit,69160000000.0
+BCS,Barclays PLC,Finanzen,69030000000.0
+HOOD,"Robinhood Markets, Inc.",Finanzen,69010000000.0
+AEP,"American Electric Power Company, Inc.",Versorger,69010000000.0
+APO,"Apollo Global Management, Inc.",Finanzen,68910000000.0
+TAK,Takeda Pharmaceutical Company Limited,Gesundheit,68629999999.99999
+LYG,Lloyds Banking Group plc,Finanzen,68599999999.99999
+ET,Energy Transfer LP,Energie,68269999999.99999
+BSX,Boston Scientific Corporation,Gesundheit,68200000000.0
+ASX,"ASE Technology Holding Co., Ltd.",Technologie,67959999999.99999
+TRGP,Targa Resources Corp.,Energie,67879999999.99999
+MFC,Manulife Financial Corporation,Finanzen,67590000000.0
+NXPI,NXP Semiconductors N.V.,Technologie,67430000000.00001
+DLR,"Digital Realty Trust, Inc.",Immobilien,67239999999.99999
+GWW,"W.W. Grainger, Inc.",Industrie,67090000000.0
+HPE,Hewlett Packard Enterprise Company,Technologie,66890000000.0
+APD,"Air Products and Chemicals, Inc.",Grundstoffe,65950000000.0
+ALL,The Allstate Corporation,Finanzen,65390000000.0
+NU,Nu Holdings Ltd.,Finanzen,64879999999.99999
+CAH,"Cardinal Health, Inc.",Gesundheit,64450000000.0
+LNG,"Cheniere Energy, Inc.",Energie,64239999999.99999
+NDAQ,"Nasdaq, Inc.",Finanzen,63880000000.0
+PSA,Public Storage,Immobilien,63540000000.0
+KMB,Kimberly-Clark Corporation,Basiskonsum,63420000000.0
+TEL,TE Connectivity plc,Technologie,63180000000.0
+BE,Bloom Energy Corporation,Industrie,62800000000.0
+CMI,Cummins Inc.,Industrie,62580000000.0
+WPM,Wheaton Precious Metals Corp.,Grundstoffe,62350000000.0
+NUE,Nucor Corporation,Grundstoffe,62030000000.0
+ROST,"Ross Stores, Inc.",Zyklischer Konsum,61620000000.0
+EW,Edwards Lifesciences Corporation,Gesundheit,61020000000.0
+NWG,NatWest Group plc,Finanzen,60530000000.0
+DB,Deutsche Bank Aktiengesellschaft,Finanzen,60390000000.0
+FAST,Fastenal Company,Industrie,60150000000.0
+MPLX,MPLX LP,Energie,60110000000.0
+OKE,"ONEOK, Inc.",Energie,59830000000.0
+D,"Dominion Energy, Inc.",Versorger,58910000000.0
+CRH,CRH plc,Grundstoffe,58870000000.0
+B,Barrick Mining Corporation,Grundstoffe,58180000000.0
+MET,"MetLife, Inc.",Finanzen,57930000000.0
+BDX,"Becton, Dickinson and Company",Gesundheit,57690000000.0
+IDXX,"IDEXX Laboratories, Inc.",Gesundheit,57680000000.0
+AFL,Aflac Incorporated,Finanzen,57520000000.0
+LITE,Lumentum Holdings Inc.,Technologie,57340000000.0
+O,Realty Income Corporation,Immobilien,57150000000.0
+PCAR,PACCAR Inc,Industrie,56620000000.0
+RBLX,Roblox Corporation,Kommunikation,55550000000.0
+AME,"AMETEK, Inc.",Industrie,55370000000.0
+IMO,Imperial Oil Limited,Energie,55160000000.0
+HONA,Honeywell Aerospace Inc.,Industrie,55160000000.0
+MDLN,Medline Inc.,Gesundheit,55130000000.0
+DAL,"Delta Air Lines, Inc.",Industrie,55130000000.0
+GRMN,Garmin Ltd.,Technologie,55050000000.0
+DEO,Diageo plc,Basiskonsum,54700000000.0
+VMRK,Vivmark Residential,Immobilien,53240000000.0
+OXY,Occidental Petroleum Corporation,Energie,52530000000.0
+KEYS,"Keysight Technologies, Inc.",Technologie,52410000000.0
+HUM,Humana Inc.,Gesundheit,52260000000.0
+A,"Agilent Technologies, Inc.",Gesundheit,52180000000.0
+SRE,Sempra,Versorger,51900000000.0
+ONC,BeOne Medicines AG,Gesundheit,51690000000.0
+XEL,Xcel Energy Inc.,Versorger,51490000000.0
+TFC,Truist Financial Corporation,Finanzen,51360000000.0
+LHX,"L3Harris Technologies, Inc.",Industrie,51160000000.0
+CCEP,Coca-Cola Europacific Partners PLC,Basiskonsum,51060000000.0
+ETR,Entergy Corporation,Versorger,51000000000.0
+UI,Ubiquiti Inc.,Technologie,50930000000.0
+F,Ford Motor Company,Zyklischer Konsum,50910000000.0
+COHR,Coherent Corp.,Technologie,50700000000.0
+FANG,"Diamondback Energy, Inc.",Energie,50660000000.0
+VST,Vistra Corp.,Versorger,50480000000.0
+DVN,Devon Energy Corporation,Energie,49680000000.0
+VTR,"Ventas, Inc.",Immobilien,49570000000.0
+NKE,"NIKE, Inc.",Zyklischer Konsum,49450000000.0
+FNV,Franco-Nevada Corporation,Grundstoffe,49400000000.0
+WAB,Westinghouse Air Brake Technologies Corporation,Industrie,48800000000.0
+HEI,HEICO Corporation,Industrie,48690000000.0
+AZO,"AutoZone, Inc.",Zyklischer Konsum,48550000000.0
+BKR,Baker Hughes Company,Energie,48480000000.0
+CVE,Cenovus Energy Inc.,Energie,48440000000.0
+WAT,Waters Corporation,Gesundheit,47780000000.0
+KDP,Keurig Dr Pepper Inc.,Basiskonsum,47700000000.0
+TEVA,Teva Pharmaceutical Industries Limited,Gesundheit,47640000000.0
+ZS,"Zscaler, Inc.",Technologie,47500000000.0
+PYPL,"PayPal Holdings, Inc.",Finanzen,47490000000.0
+INFY,Infosys Limited,Technologie,47260000000.0
+P,"Everpure, Inc.",Technologie,47080000000.0
+SE,Sea Limited,Zyklischer Konsum,47040000000.0
+CMG,"Chipotle Mexican Grill, Inc.",Zyklischer Konsum,47020000000.0
+FERG,Ferguson Enterprises Inc.,Industrie,46840000000.0
+NOK,Nokia Oyj,Technologie,46810000000.0
+MSCI,MSCI Inc.,Finanzen,46760000000.0
+MT,ArcelorMittal S.A.,Grundstoffe,46310000000.0
+LYV,"Live Nation Entertainment, Inc.",Kommunikation,46070000000.0
+SYY,Sysco Holdings Corporation,Basiskonsum,45880000000.0
+IQV,IQVIA Holdings Inc.,Gesundheit,45600000000.0
+EXC,Exelon Corporation,Versorger,45590000000.0
+NTRA,"Natera, Inc.",Gesundheit,45520000000.0
+ADSK,"Autodesk, Inc.",Technologie,45480000000.0
+XYZ,"Block, Inc.",Technologie,45230000000.0
+VYLR,Vylor Inc.,Finanzen,45160000000.0
+YUM,"Yum! Brands, Inc.",Zyklischer Konsum,45040000000.0
+BIIB,Biogen Inc.,Gesundheit,45000000000.0
+HMC,"Honda Motor Co., Ltd.",Zyklischer Konsum,44940000000.0
+VEEV,Veeva Systems Inc.,Gesundheit,44930000000.0
+FER,Ferrovial N.V.,Industrie,44850000000.0
+ROP,"Roper Technologies, Inc.",Technologie,44780000000.0
+RKT,"Rocket Companies, Inc.",Finanzen,44380000000.0
+ROK,"Rockwell Automation, Inc.",Industrie,44380000000.0
+TRI,Thomson Reuters Corporation,Industrie,44250000000.0
+SKYD,Skydance Corporation,Kommunikation,44240000000.0
+ED,"Consolidated Edison, Inc.",Versorger,43830000000.0
+WCN,"Waste Connections, Inc.",Industrie,43740000000.0
+ARES,Ares Management Corporation,Finanzen,43700000000.0
+EBAY,eBay Inc.,Zyklischer Konsum,43260000000.0
+STT,State Street Corporation,Finanzen,43210000000.0
+VIK,Viking Holdings Ltd,Zyklischer Konsum,42890000000.0
+TKO,"TKO Group Holdings, Inc.",Kommunikation,42820000000.0
+FITB,Fifth Third Bancorp,Finanzen,42720000000.0
+AMP,"Ameriprise Financial, Inc.",Finanzen,42100000000.0
+FOXA,Fox Corporation,Kommunikation,41980000000.0
+CARR,Carrier Global Corporation,Industrie,41710000000.0
+FIX,"Comfort Systems USA, Inc.",Industrie,41610000000.0
+VALE,Vale S.A.,Grundstoffe,41520000000.0
+HLN,Haleon plc,Gesundheit,41100000000.0
+WDS,Woodside Energy Group Ltd,Energie,41020000000.0
+ABEV,Ambev S.A.,Basiskonsum,40920000000.0
+CCL,Carnival Corporation Ltd.,Zyklischer Konsum,40730000000.0
+STM,STMicroelectronics N.V.,Technologie,40680000000.0
+KR,The Kroger Co.,Basiskonsum,40320000000.0
+OKTA,"Okta, Inc.",Technologie,40320000000.0
+NTAP,"NetApp, Inc.",Technologie,40300000000.0
+CBRE,"CBRE Group, Inc.",Immobilien,40290000000.0
+MLM,"Martin Marietta Materials, Inc.",Grundstoffe,40260000000.0
+BIP,Brookfield Infrastructure Partners Inc.,Versorger,40220000000.0
+PAYX,"Paychex, Inc.",Technologie,40210000000.0
+AIG,"American International Group, Inc.",Finanzen,40140000000.0
+CHT,"Chunghwa Telecom Co., Ltd.",Kommunikation,39960000000.0
+RVMD,"Revolution Medicines, Inc.",Gesundheit,39950000000.0
+WDAY,"Workday, Inc.",Technologie,39760000000.0
+TTWO,"Take-Two Interactive Software, Inc.",Kommunikation,39550000000.0
+ESLT,Elbit Systems Ltd.,Industrie,39190000000.0
+CCI,Crown Castle Inc.,Immobilien,39100000000.0
+CBOE,"Cboe Global Markets, Inc.",Finanzen,38950000000.0
+WEC,"WEC Energy Group, Inc.",Versorger,38780000000.0
+RPRX,Royalty Pharma plc,Gesundheit,38640000000.0
+AU,AngloGold Ashanti plc,Grundstoffe,38540000000.0
+SLF,Sun Life Financial Inc.,Finanzen,38340000000.0
+PRU,"Prudential Financial, Inc.",Finanzen,38180000000.0
+CIEN,Ciena Corporation,Technologie,37900000000.0
+EL,The Estée Lauder Companies Inc.,Basiskonsum,37710000000.0
+PEG,Public Service Enterprise Group Incorporated,Versorger,37680000000.0
+IBKR,"Interactive Brokers Group, Inc.",Finanzen,37550000000.0
+ALC,Alcon Inc.,Gesundheit,37510000000.0
+KB,KB Financial Group Inc.,Finanzen,37480000000.0
+FMX,"Fomento Económico Mexicano, S.A.B. de C.V.",Basiskonsum,37450000000.0
+VOD,Vodafone Group Public Limited Company,Kommunikation,37440000000.0
+INSM,Insmed Incorporated,Gesundheit,37260000000.0
+JD,"JD.com, Inc.",Zyklischer Konsum,36760000000.0
+VMC,Vulcan Materials Company,Grundstoffe,36740000000.0
+MCHP,Microchip Technology Incorporated,Technologie,36630000000.0
+QSR,Restaurant Brands International Inc.,Zyklischer Konsum,36270000000.0
+ALAB,"Astera Labs, Inc.",Technologie,36190000000.0
+GEHC,GE HealthCare Technologies Inc.,Gesundheit,36000000000.0
+AXON,"Axon Enterprise, Inc.",Industrie,35870000000.0
+RKLB,Rocket Lab Corporation,Industrie,35670000000.0
+IX,ORIX Corporation,Finanzen,35560000000.0
+ODFL,"Old Dominion Freight Line, Inc.",Industrie,35480000000.0
+ILMN,"Illumina, Inc.",Gesundheit,35190000000.0
+UAL,"United Airlines Holdings, Inc.",Industrie,35180000000.0
+DHI,"D.R. Horton, Inc.",Zyklischer Konsum,35150000000.0
+HSY,The Hershey Company,Basiskonsum,35120000000.0
+ERIC,Telefonaktiebolaget LM Ericsson (publ),Technologie,34720000000.0
+EXR,Extra Space Storage Inc.,Immobilien,34710000000.0
+SN,"SharkNinja, Inc.",Zyklischer Konsum,34650000000.0
+HIG,"The Hartford Insurance Group, Inc.",Finanzen,34570000000.0
+IRM,Iron Mountain Incorporated,Immobilien,34420000000.0
+TER,"Teradyne, Inc.",Technologie,34400000000.0
+ZTS,Zoetis Inc.,Gesundheit,34270000000.000004
+RMD,ResMed Inc.,Gesundheit,34049999999.999996
+SUNB,"Sunbelt Rentals Holdings, Inc.",Industrie,33770000000.000004
+GFI,Gold Fields Limited,Grundstoffe,33759999999.999996
+MTD,Mettler-Toledo International Inc.,Gesundheit,33659999999.999996
+ACGL,Arch Capital Group Ltd.,Finanzen,33490000000.000004
+GMAB,Genmab A/S,Gesundheit,33330000000.0
+PCG,PG&E Corporation,Versorger,33060000000.000004
+CPNG,"Coupang, Inc.",Zyklischer Konsum,33049999999.999996
+WTW,Willis Towers Watson Public Limited Company,Finanzen,32799999999.999996
+IR,Ingersoll Rand Inc.,Industrie,32799999999.999996
+TEAM,Atlassian Corporation,Technologie,32409999999.999996
+CBRS,Cerebras Systems Inc.,Technologie,31910000000.0
+CNC,Centene Corporation,Gesundheit,31860000000.0
+NTR,Nutrien Ltd.,Grundstoffe,31820000000.0
+CRWV,"CoreWeave, Inc.",Technologie,31730000000.0
+STLD,"Steel Dynamics, Inc.",Grundstoffe,31680000000.0
+ROIV,Roivant Sciences Ltd.,Gesundheit,31610000000.0
+FLEX,Flex Ltd.,Technologie,31520000000.0
+TS,Tenaris S.A.,Energie,31350000000.0
+UMC,United Microelectronics Corporation,Technologie,31270000000.0
+LH,Labcorp Holdings Inc.,Gesundheit,30960000000.0
+JBL,Jabil Inc.,Technologie,30890000000.0
+TDY,Teledyne Technologies Incorporated,Technologie,30720000000.0
+VRSN,"VeriSign, Inc.",Technologie,30710000000.0
+FTS,Fortis Inc.,Versorger,30660000000.0
+AWK,"American Water Works Company, Inc.",Versorger,30620000000.0
+PBA,Pembina Pipeline Corporation,Energie,30510000000.0
+EQT,EQT Corporation,Energie,30500000000.0
+DG,Dollar General Corporation,Basiskonsum,30470000000.0
+ATI,ATI Inc.,Industrie,30470000000.0
+DXCM,"DexCom, Inc.",Gesundheit,30440000000.0
+AEE,Ameren Corporation,Versorger,30390000000.0
+RYAAY,Ryanair Holdings plc,Industrie,30220000000.0
+EME,"EMCOR Group, Inc.",Industrie,30210000000.0
+CHTR,"Charter Communications, Inc.",Kommunikation,30170000000.0
+CPAY,"Corpay, Inc.",Technologie,30120000000.0
+CQP,"Cheniere Energy Partners, L.P.",Energie,30000000000.0
+ECHO,EchoStar Corporation,Kommunikation,29940000000.0
+SHG,"Shinhan Financial Group Co., Ltd.",Finanzen,29940000000.0
+RBRK,"Rubrik, Inc.",Technologie,29870000000.0
+DGX,Quest Diagnostics Incorporated,Gesundheit,29840000000.0
+PUK,Prudential plc,Finanzen,29780000000.0
+CPRT,"Copart, Inc.",Industrie,29780000000.0
+RJF,"Raymond James Financial, Inc.",Finanzen,29600000000.0
+CCJ,Cameco Corporation,Energie,29500000000.0
+ADM,Archer-Daniels-Midland Company,Basiskonsum,29450000000.0
+TW,Tradeweb Markets Inc.,Finanzen,29300000000.0
+HPQ,HP Inc.,Technologie,29180000000.0
+WRB,W. R. Berkley Corporation,Finanzen,29110000000.0
+VG,"Venture Global, Inc.",Energie,29100000000.0
+KHC,The Kraft Heinz Company,Basiskonsum,29090000000.0
+CLS,Celestica Inc.,Technologie,28920000000.0
+CASY,"Casey's General Stores, Inc.",Zyklischer Konsum,28910000000.0
+DTE,DTE Energy Company,Versorger,28680000000.0
+VLTO,Veralto Corporation,Industrie,28610000000.0
+BSP,Bending Spoons S.p.A.,Technologie,28470000000.0
+ATO,Atmos Energy Corporation,Versorger,28420000000.0
+PHG,Koninklijke Philips N.V.,Gesundheit,28380000000.0
+NTRS,Northern Trust Corporation,Finanzen,28350000000.0
+MSTR,Strategy Inc,Technologie,28330000000.0
+FWONK,Formula One Group,Kommunikation,28000000000.0
+EXPE,"Expedia Group, Inc.",Zyklischer Konsum,27970000000.0
+NBIS,Nebius Group N.V.,Kommunikation,27880000000.0
+BAP,Credicorp Ltd.,Finanzen,27720000000.0
+CINF,Cincinnati Financial Corporation,Finanzen,27720000000.0
+DRI,"Darden Restaurants, Inc.",Zyklischer Konsum,27700000000.0
+VRSK,"Verisk Analytics, Inc.",Industrie,27640000000.0
+MTB,M&T Bank Corporation,Finanzen,27550000000.0
+DLTR,"Dollar Tree, Inc.",Basiskonsum,27390000000.0
+HBAN,Huntington Bancshares Incorporated,Finanzen,27390000000.0
+TWLO,Twilio Inc.,Technologie,27270000000.0
+TCOM,Trip.com Group Limited,Zyklischer Konsum,27200000000.0
+OTIS,Otis Worldwide Corporation,Industrie,27160000000.0
+CTSH,Cognizant Technology Solutions Corporation,Technologie,27110000000.0
+CNP,"CenterPoint Energy, Inc.",Versorger,27070000000.0
+FISV,"Fiserv, Inc.",Finanzen,26950000000.0
+COIN,"Coinbase Global, Inc.",Finanzen,26930000000.0
+ON,ON Semiconductor Corporation,Technologie,26860000000.0
+WST,"West Pharmaceutical Services, Inc.",Gesundheit,26720000000.0
+VICI,VICI Properties Inc.,Immobilien,26530000000.0
+FE,FirstEnergy Corp.,Versorger,26520000000.0
+ES,Eversource Energy,Versorger,26500000000.0
+AER,AerCap Holdings N.V.,Industrie,26370000000.0
+LSCC,Lattice Semiconductor Corporation,Technologie,26370000000.0
+EXPD,"Expeditors International of Washington, Inc.",Industrie,26200000000.0
+CHD,"Church & Dwight Co., Inc.",Basiskonsum,26140000000.0
+DOV,Dover Corporation,Industrie,26090000000.0
+PPG,"PPG Industries, Inc.",Grundstoffe,25840000000.0
+ULTA,"Ulta Beauty, Inc.",Zyklischer Konsum,25710000000.0
+EC,Ecopetrol S.A.,Energie,25710000000.0
+HAL,Halliburton Company,Energie,25650000000.0
+NMR,"Nomura Holdings, Inc.",Finanzen,25630000000.0
+FFIV,"F5, Inc.",Technologie,25630000000.0
+ZM,"Zoom Communications, Inc.",Technologie,25610000000.0
+BBD,Banco Bradesco S.A.,Finanzen,25540000000.0
+TPR,"Tapestry, Inc.",Zyklischer Konsum,25520000000.0
+IOT,Samsara Inc.,Technologie,25340000000.0
+PPL,PPL Corporation,Versorger,25190000000.0
+EIX,Edison International,Versorger,24950000000.0
+IHG,InterContinental Hotels Group PLC,Zyklischer Konsum,24930000000.0
+OMC,Omnicom Group Inc.,Kommunikation,24900000000.0
+THC,Tenet Healthcare Corporation,Gesundheit,24730000000.0
+BRO,"Brown & Brown, Inc.",Finanzen,24610000000.0
+BEP,Brookfield Renewable Partners L.P.,Versorger,24580000000.0
+STE,STERIS plc,Gesundheit,24510000000.0
+ARXS,"Arxis, Inc.",Industrie,24400000000.0
+FTI,TechnipFMC plc,Energie,24270000000.0
+AMRZ,Amrize AG,Grundstoffe,24260000000.0
+UTHR,United Therapeutics Corporation,Gesundheit,23970000000.0
+GPN,Global Payments Inc.,Industrie,23900000000.0
+GH,"Guardant Health, Inc.",Gesundheit,23880000000.0
+TECK,Teck Resources Limited,Grundstoffe,23860000000.0
+U,Unity Software Inc.,Technologie,23740000000.0
+USFD,US Foods Holding Corp.,Basiskonsum,23640000000.0
+KOF,"Coca-Cola FEMSA, S.A.B. de C.V.",Basiskonsum,23590000000.0
+HUBB,Hubbell Incorporated,Industrie,23500000000.0
+CDW,CDW Corporation,Technologie,23470000000.0
+CFG,"Citizens Financial Group, Inc.",Finanzen,23440000000.0
+INCY,Incyte Corporation,Gesundheit,23430000000.0
+AFRM,"Affirm Holdings, Inc.",Finanzen,23330000000.0
+MKL,Markel Group Inc.,Finanzen,23060000000.0
+ALNY,"Alnylam Pharmaceuticals, Inc.",Gesundheit,23040000000.0
+NRG,"NRG Energy, Inc.",Versorger,22990000000.0
+LVS,Las Vegas Sands Corp.,Zyklischer Konsum,22950000000.0
+MDB,"MongoDB, Inc.",Technologie,22710000000.0
+STZ,"Constellation Brands, Inc.",Basiskonsum,22650000000.0
+XYL,Xylem Inc.,Industrie,22590000000.0
+RL,Ralph Lauren Corporation,Zyklischer Konsum,22510000000.0
+Q,"Qnity Electronics, Inc.",Technologie,22510000000.0
+VTRS,Viatris Inc.,Gesundheit,22450000000.0
+XPO,"XPO, Inc.",Industrie,22430000000.0
+BR,"Broadridge Financial Solutions, Inc.",Technologie,22430000000.0
+RDDT,"Reddit, Inc.",Kommunikation,22260000000.0
+CMS,CMS Energy Corporation,Versorger,22250000000.0
+WWD,"Woodward, Inc.",Industrie,22010000000.0
+FCNCA,"First Citizens BancShares, Inc.",Finanzen,22000000000.0
+TSN,"Tyson Foods, Inc.",Basiskonsum,21990000000.0
+RGLD,"Royal Gold, Inc.",Grundstoffe,21990000000.0
+ENTG,"Entegris, Inc.",Technologie,21990000000.0
+KGC,Kinross Gold Corporation,Grundstoffe,21980000000.0
+BEKE,KE Holdings Inc.,Immobilien,21610000000.0
+CIB,Grupo Cibest S.A.,Finanzen,21560000000.0
+L,Loews Corporation,Finanzen,21510000000.0
+PTC,PTC Inc.,Technologie,21470000000.0
+LUV,Southwest Airlines Co.,Industrie,21370000000.0
+PFG,"Principal Financial Group, Inc.",Finanzen,21130000000.0
+GFS,GLOBALFOUNDRIES Inc.,Technologie,20990000000.0
+PHM,"PulteGroup, Inc.",Zyklischer Konsum,20970000000.0
+BIDU,"Baidu, Inc.",Kommunikation,20940000000.0
+RS,"Reliance, Inc.",Grundstoffe,20940000000.0
+NI,NiSource Inc.,Versorger,20940000000.0
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrie,20910000000.0
+RCI,Rogers Communications Inc.,Kommunikation,20900000000.0
+RF,Regions Financial Corporation,Finanzen,20840000000.0
+WSM,"Williams-Sonoma, Inc.",Zyklischer Konsum,20730000000.0
+BNTX,BioNTech SE,Gesundheit,20660000000.0
+ITT,ITT Inc.,Industrie,20660000000.0
+SYM,Symbotic Inc.,Industrie,20640000000.0
+PKG,Packaging Corporation of America,Zyklischer Konsum,20620000000.0
+SW,Smurfit Westrock Plc,Zyklischer Konsum,20520000000.0
+FTAI,FTAI Aviation Ltd.,Industrie,20460000000.0
+VIV,Telefônica Brasil S.A.,Kommunikation,20430000000.0
+TROW,"T. Rowe Price Group, Inc.",Finanzen,20290000000.0
+ZBH,"Zimmer Biomet Holdings, Inc.",Gesundheit,20270000000.0
+EFX,Equifax Inc.,Industrie,20260000000.0
+DD,"DuPont de Nemours, Inc.",Grundstoffe,20130000000.0
+SBAC,SBA Communications Corporation,Immobilien,20110000000.0
+LPLA,LPL Financial Holdings Inc.,Finanzen,19970000000.0
+TOST,"Toast, Inc.",Technologie,19970000000.0
+SYF,Synchrony Financial,Finanzen,19960000000.0
+APG,APi Group Corporation,Industrie,19940000000.0
+EXE,Expand Energy Corporation,Energie,19890000000.0
+EVRG,"Evergy, Inc.",Versorger,19840000000.0
+IFF,International Flavors & Fragrances Inc.,Grundstoffe,19730000000.0
+NVT,nVent Electric plc,Industrie,19640000000.0
+BCE,BCE Inc.,Kommunikation,19600000000.0
+GEN,Gen Digital Inc.,Technologie,19470000000.0
+FTV,Fortive Corporation,Technologie,19360000000.0
+WIT,Wipro Limited,Technologie,19350000000.0
+BBY,"Best Buy Co., Inc.",Zyklischer Konsum,19330000000.0
+SSNC,"SS&C Technologies Holdings, Inc.",Technologie,19300000000.0
+SNX,TD SYNNEX Corporation,Technologie,19290000000.0
+TPL,Texas Pacific Land Corporation,Energie,19260000000.0
+RIVN,"Rivian Automotive, Inc.",Zyklischer Konsum,19190000000.0
+KEY,KeyCorp,Finanzen,19190000000.0
+AMCR,Amcor plc,Zyklischer Konsum,19120000000.0
+TLN,Talen Energy Corporation,Versorger,19110000000.0
+CHKP,Check Point Software Technologies Ltd.,Technologie,18950000000.0
+TSCO,Tractor Supply Company,Zyklischer Konsum,18940000000.0
+DOW,Dow Inc.,Grundstoffe,18930000000.0
+MTSI,"MACOM Technology Solutions Holdings, Inc.",Technologie,18840000000.0
+ESS,"Essex Property Trust, Inc.",Immobilien,18770000000.0
+BCH,Banco de Chile,Finanzen,18710000000.0
+FDXF,"FedEx Freight Holding Company, Inc.",Industrie,18650000000.0
+CW,Curtiss-Wright Corporation,Industrie,18510000000.0
+LNT,Alliant Energy Corporation,Versorger,18500000000.0
+ROL,"Rollins, Inc.",Zyklischer Konsum,18490000000.0
+SWKS,"Skyworks Solutions, Inc.",Technologie,18420000000.0
+SMCI,"Super Micro Computer, Inc.",Technologie,18310000000.0
+TPG,TPG Inc.,Finanzen,18240000000.0
+MEDP,"Medpace Holdings, Inc.",Gesundheit,18210000000.0
+SNA,Snap-on Incorporated,Industrie,18170000000.0
+WMG,Warner Music Group Corp.,Kommunikation,18130000000.0
+NDSN,Nordson Corporation,Industrie,18100000000.0
+SMMT,Summit Therapeutics Inc.,Gesundheit,18080000000.0
+BSBR,Banco Santander (Brasil) S.A.,Finanzen,17900000000.0
+YUMC,"Yum China Holdings, Inc.",Zyklischer Konsum,17810000000.0
+CRDO,Credo Technology Group Holding Ltd,Technologie,17800000000.0
+AS,"Amer Sports, Inc.",Zyklischer Konsum,17760000000.0
+RVTY,"Revvity, Inc.",Gesundheit,17700000000.0
+GFL,GFL Environmental Inc.,Industrie,17580000000.0
+PFGC,Performance Food Group Company,Basiskonsum,17570000000.0
+TME,Tencent Music Entertainment Group,Kommunikation,17500000000.0
+WES,"Western Midstream Partners, LP",Energie,17500000000.0
+GIB,CGI Inc.,Technologie,17490000000.0
+PAA,"Plains All American Pipeline, L.P.",Energie,17440000000.0
+BBIO,"BridgeBio Pharma, Inc.",Gesundheit,17420000000.0
+ASND,Ascendis Pharma A/S,Gesundheit,17370000000.0
+PR,Permian Resources Corporation,Energie,17350000000.0
+SOFI,"SoFi Technologies, Inc.",Finanzen,17340000000.0
+CRL,"Charles River Laboratories International, Inc.",Gesundheit,17260000000.0
+J,Jacobs Solutions Inc.,Industrie,17120000000.000002
+SBS,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,Versorger,17120000000.000002
+RBC,RBC Bearings Incorporated,Industrie,17110000000.0
+AKAM,"Akamai Technologies, Inc.",Technologie,17100000000.000002
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrie,17079999999.999998
+KSPI,Joint Stock Company Kaspi.kz,Technologie,17050000000.0
+LDOS,"Leidos Holdings, Inc.",Technologie,17030000000.000002
+QNT,Quantinuum Inc.,Technologie,17020000000.0
+IEX,IDEX Corporation,Industrie,17000000000.0
+BG,Bunge Global SA,Basiskonsum,16870000000.000002
+BALL,Ball Corporation,Zyklischer Konsum,16860000000.0
+H,Hyatt Hotels Corporation,Zyklischer Konsum,16790000000.0
+KIM,Kimco Realty Corporation,Immobilien,16680000000.0
+NTSK,"Netskope, Inc.",Technologie,16670000000.000002
+HST,"Host Hotels & Resorts, Inc.",Immobilien,16660000000.0
+NBIX,"Neurocrine Biosciences, Inc.",Gesundheit,16640000000.0
+GIS,"General Mills, Inc.",Basiskonsum,16540000000.0
+RBA,"RB Global, Inc.",Industrie,16530000000.000002
+GKOS,Glaukos Corporation,Gesundheit,16520000000.0
+WF,Woori Financial Group Inc.,Finanzen,16489999999.999998
+EXEL,"Exelixis, Inc.",Gesundheit,16489999999.999998
+GPC,Genuine Parts Company,Zyklischer Konsum,16480000000.0
+HTHT,H World Group Limited,Zyklischer Konsum,16430000000.0
+ULS,UL Solutions Inc.,Industrie,16379999999.999998
+INVH,Invitation Homes Inc.,Immobilien,16360000000.0
+CRS,Carpenter Technology Corporation,Industrie,16309999999.999998
+RGA,"Reinsurance Group of America, Incorporated",Finanzen,16280000000.000002
+TYL,"Tyler Technologies, Inc.",Technologie,16270000000.0
+JLL,Jones Lang LaSalle Incorporated,Immobilien,16239999999.999998
+MAIR,Madison Air Solutions Corporation,Industrie,16230000000.0
+CF,"CF Industries Holdings, Inc.",Grundstoffe,16200000000.0
+ICLR,ICON Public Limited Company,Gesundheit,16129999999.999998
+SAIL,"SailPoint, Inc.",Technologie,16120000000.000002
+FSLR,"First Solar, Inc.",Technologie,16100000000.000002
+YPF,YPF Sociedad Anónima,Energie,16050000000.0
+BEN,Franklin Templeton Inc.,Finanzen,16050000000.0
+ARMK,Aramark,Industrie,16050000000.0
+EMA,Emera Incorporated,Versorger,16050000000.0
+TU,TELUS Corporation,Kommunikation,16030000000.000002
+IP,International Paper Company,Zyklischer Konsum,15940000000.0
+ZTO,ZTO Express (Cayman) Inc.,Industrie,15770000000.0
+PKX,POSCO Holdings Inc.,Grundstoffe,15760000000.0
+MGA,Magna International Inc.,Zyklischer Konsum,15750000000.0
+EWBC,"East West Bancorp, Inc.",Finanzen,15740000000.0
+OHI,"Omega Healthcare Investors, Inc.",Immobilien,15680000000.0
+CACI,CACI International Inc,Technologie,15670000000.0
+OVV,Ovintiv Inc.,Energie,15630000000.0
+WCC,"WESCO International, Inc.",Industrie,15620000000.0
+LAMR,Lamar Advertising Company,Immobilien,15620000000.0
+AHR,"American Healthcare REIT, Inc.",Immobilien,15520000000.0
+JAZZ,Jazz Pharmaceuticals plc,Gesundheit,15420000000.0
+ALLE,Allegion plc,Industrie,15410000000.0
+CSL,Carlisle Companies Incorporated,Industrie,15410000000.0
+ZBRA,Zebra Technologies Corporation,Technologie,15350000000.0
+CLH,"Clean Harbors, Inc.",Industrie,15330000000.0
+SOLV,Solventum Corporation,Gesundheit,15320000000.0
+WPC,W. P. Carey Inc.,Immobilien,15260000000.0
+LYB,LyondellBasell Industries N.V.,Grundstoffe,15230000000.0
+SUI,"Sun Communities, Inc.",Immobilien,15210000000.0
+SWK,"Stanley Black & Decker, Inc.",Industrie,15190000000.0
+DT,"Dynatrace, Inc.",Technologie,15160000000.0
+DINO,HF Sinclair Corporation,Energie,15130000000.0
+KYMR,"Kymera Therapeutics, Inc.",Gesundheit,15130000000.0
+PS,Pershing Square Inc.,Finanzen,15120000000.0
+COKE,"Coca-Cola Consolidated, Inc.",Basiskonsum,15090000000.0
+TSEM,Tower Semiconductor Ltd.,Technologie,15090000000.0
+MTZ,"MasTec, Inc.",Industrie,15070000000.0
+HAS,"Hasbro, Inc.",Zyklischer Konsum,15040000000.0
+OWL,Blue Owl Capital Inc.,Finanzen,15040000000.0
+LEN,Lennar Corporation,Zyklischer Konsum,15030000000.0
+AIZ,"Assurant, Inc.",Finanzen,14990000000.0
+DOCU,"DocuSign, Inc.",Technologie,14980000000.0
+CNH,CNH Industrial N.V.,Industrie,14970000000.0
+MAS,Masco Corporation,Industrie,14960000000.0
+EG,"Everest Group, Ltd.",Finanzen,14940000000.0
+TIGO,Millicom International Cellular S.A.,Kommunikation,14850000000.0
+JBS,JBS N.V.,Basiskonsum,14830000000.0
+LTM,LATAM Airlines Group S.A.,Industrie,14750000000.0
+DOC,"Healthpeak Properties, Inc.",Immobilien,14750000000.0
+MAA,"Mid-America Apartment Communities, Inc.",Immobilien,14690000000.0
+FROG,JFrog Ltd.,Technologie,14640000000.0
+EMBJ,Embraer S.A.,Industrie,14550000000.0
+BSAC,Banco Santander-Chile,Finanzen,14540000000.0
+CRBG,"Corebridge Financial, Inc.",Finanzen,14450000000.0
+BTSG,"BrightSpring Health Services, Inc.",Gesundheit,14420000000.0
+IONQ,"IonQ, Inc.",Technologie,14420000000.0
+NWSA,News Corporation,Kommunikation,14390000000.0
+VNOM,"Viper Energy, Inc.",Energie,14350000000.0
+SITM,SiTime Corporation,Technologie,14350000000.0
+NLY,"Annaly Capital Management, Inc.",Immobilien,14340000000.0
+LECO,"Lincoln Electric Holdings, Inc.",Industrie,14320000000.0
+GNRC,Generac Holdings Inc.,Industrie,14130000000.0
+PAG,"Penske Automotive Group, Inc.",Zyklischer Konsum,14120000000.0
+JHX,James Hardie Industries plc,Grundstoffe,14080000000.0
+APA,APA Corporation,Energie,14070000000.0
+PAAS,Pan American Silver Corp.,Grundstoffe,13980000000.0
+SQM,Sociedad Química y Minera de Chile S.A.,Grundstoffe,13970000000.0
+TXT,Textron Inc.,Industrie,13960000000.0
+AMH,American Homes 4 Rent,Immobilien,13960000000.0
+WY,Weyerhaeuser Company,Immobilien,13950000000.0
+SJM,The J. M. Smucker Company,Basiskonsum,13900000000.0
+TRU,TransUnion,Finanzen,13850000000.0
+REG,Regency Centers Corporation,Immobilien,13720000000.0
+NTNX,"Nutanix, Inc.",Technologie,13710000000.0
+BAX,Baxter International Inc.,Gesundheit,13670000000.0
+EQH,"Equitable Holdings, Inc.",Finanzen,13640000000.0
+LOGI,Logitech International S.A.,Technologie,13580000000.0
+FICO,Fair Isaac Corporation,Technologie,13580000000.0
+SGI,Somnigroup International Inc.,Zyklischer Konsum,13550000000.0
+SNN,Smith & Nephew plc,Gesundheit,13550000000.0
+BURL,"Burlington Stores, Inc.",Zyklischer Konsum,13490000000.0
+ELAN,Elanco Animal Health Incorporated,Gesundheit,13470000000.0
+CR,Crane Company,Industrie,13460000000.0
+MOD,"Modexus Solutions, Inc.",Industrie,13430000000.0
+MANH,"Manhattan Associates, Inc.",Technologie,13430000000.0
+WTRG,"Essential Utilities, Inc.",Versorger,13390000000.0
+CART,Maplebear Inc.,Zyklischer Konsum,13370000000.0
+TRMB,Trimble Inc.,Technologie,13360000000.0
+RNR,RenaissanceRe Holdings Ltd.,Finanzen,13340000000.0
+PAC,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",Industrie,13340000000.0
+CX,"CEMEX, S.A.B. de C.V.",Grundstoffe,13320000000.0
+AVY,Avery Dennison Corporation,Zyklischer Konsum,13290000000.0
+ERIE,Erie Indemnity Company,Finanzen,13280000000.0
+W,Wayfair Inc.,Zyklischer Konsum,13250000000.0
+ARCC,Ares Capital Corporation,Finanzen,13210000000.0
+CG,The Carlyle Group Inc.,Finanzen,13130000000.0
+PNFP,"Pinnacle Financial Partners, Inc.",Finanzen,13130000000.0
+UDR,"UDR, Inc.",Immobilien,13120000000.0
+KEP,Korea Electric Power Corporation,Versorger,13120000000.0
+RPM,RPM International Inc.,Grundstoffe,13050000000.0
+CHYM,"Chime Financial, Inc.",Technologie,13050000000.0
+CCK,"Crown Holdings, Inc.",Zyklischer Konsum,13040000000.0
+DTM,"DT Midstream, Inc.",Energie,13040000000.0
+AEG,Aegon Ltd.,Finanzen,13020000000.0
+MKC,"McCormick & Company, Incorporated",Basiskonsum,12940000000.0
+CSGP,"CoStar Group, Inc.",Immobilien,12940000000.0
+BWXT,"BWX Technologies, Inc.",Industrie,12920000000.0
+PEN,"Penumbra, Inc.",Gesundheit,12900000000.0
+FIS,"Fidelity National Information Services, Inc.",Finanzen,12890000000.0
+FUTU,Futu Holdings Limited,Finanzen,12870000000.0
+NVR,"NVR, Inc.",Zyklischer Konsum,12850000000.0
+MKSI,MKS Inc.,Technologie,12840000000.0
+ELS,"Equity LifeStyle Properties, Inc.",Immobilien,12830000000.0
+CLX,The Clorox Company,Basiskonsum,12820000000.0
+FLUT,Flutter Entertainment plc,Zyklischer Konsum,12800000000.0
+BF.A,Brown-Forman Corporation,Basiskonsum,12730000000.0
+CDE,"Coeur Mining, Inc.",Grundstoffe,12720000000.0
+BAH,Booz Allen Hamilton Holding Corporation,Industrie,12710000000.0
+HII,"Huntington Ingalls Industries, Inc.",Industrie,12700000000.0
+NYT,The New York Times Company,Kommunikation,12650000000.0
+CNA,CNA Financial Corporation,Finanzen,12620000000.0
+JAN,"Janus Living, Inc.",Immobilien,12480000000.0
+MICC,The Magnum Ice Cream Company N.V.,Basiskonsum,12460000000.0
+DPZ,"Domino's Pizza, Inc.",Zyklischer Konsum,12450000000.0
+EHC,Encompass Health Corporation,Gesundheit,12450000000.0
+FN,Fabrinet,Technologie,12450000000.0
+IVZ,Invesco Ltd.,Finanzen,12440000000.0
+BMRN,BioMarin Pharmaceutical Inc.,Gesundheit,12330000000.0
+FRHC,Freedom Holding Corp.,Finanzen,12310000000.0
+BEPC,Brookfield Renewable Corporation,Versorger,12300000000.0
+CRCL,"Circle Internet Group, Inc.",Finanzen,12290000000.0
+RTO,Rentokil Initial plc,Industrie,12290000000.0
+LII,Lennox International Inc.,Industrie,12200000000.0
+BJ,"BJ's Wholesale Club Holdings, Inc.",Basiskonsum,12190000000.0
+AFG,"American Financial Group, Inc.",Finanzen,12160000000.0
+SKM,"SK Telecom Co., Ltd.",Kommunikation,12140000000.0
+LI,Li Auto Inc.,Zyklischer Konsum,12140000000.0
+TEM,"Tempus AI, Inc.",Gesundheit,12140000000.0
+PNW,Pinnacle West Capital Corporation,Versorger,12090000000.0
+UNM,Unum Group,Finanzen,12040000000.0
+S,"SentinelOne, Inc.",Technologie,11990000000.0
+INIO,Innio N.V.,Industrie,11980000000.0
+GDDY,GoDaddy Inc.,Technologie,11970000000.0
+RDY,Dr. Reddy's Laboratories Limited,Gesundheit,11950000000.0
+WSE,Wise Group plc,Technologie,11950000000.0
+SEIC,SEI Investments Company,Finanzen,11940000000.0
+WTS,"Watts Water Technologies, Inc.",Industrie,11930000000.0
+MOH,"Molina Healthcare, Inc.",Gesundheit,11920000000.0
+RIG,Transocean Ltd.,Energie,11890000000.0
+TOL,"Toll Brothers, Inc.",Zyklischer Konsum,11880000000.0
+PINS,"Pinterest, Inc.",Kommunikation,11820000000.0
+RYAN,"Ryan Specialty Holdings, Inc.",Finanzen,11800000000.0
+HALO,"Halozyme Therapeutics, Inc.",Gesundheit,11770000000.0
+RGEN,Repligen Corporation,Gesundheit,11710000000.0
+TXRH,"Texas Roadhouse, Inc.",Zyklischer Konsum,11680000000.0
+ENSG,"The Ensign Group, Inc.",Gesundheit,11670000000.0
+TLK,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,Kommunikation,11650000000.0
+FNF,"Fidelity National Financial, Inc.",Finanzen,11650000000.0
+AGI,Alamos Gold Inc.,Grundstoffe,11630000000.0
+BSY,"Bentley Systems, Incorporated",Technologie,11490000000.0
+ALLY,Ally Financial Inc.,Finanzen,11480000000.0
+MLI,"Mueller Industries, Inc.",Industrie,11480000000.0
+RRX,Regal Rexnord Corporation,Industrie,11460000000.0
+FRO,Frontline plc,Energie,11430000000.0
+UHS,"Universal Health Services, Inc.",Gesundheit,11420000000.0
+GGG,Graco Inc.,Industrie,11410000000.0
+GSAT,"Globalstar, Inc.",Kommunikation,11380000000.0
+BXP,"BXP, Inc.",Immobilien,11340000000.0
+SIRI,Sirius XM Holdings Inc.,Kommunikation,11330000000.0
+ENLT,Enlight Renewable Energy Ltd,Versorger,11320000000.0
+SOLS,"Solstice Advanced Materials, Inc.",Grundstoffe,11310000000.0
+GLPI,"Gaming and Leisure Properties, Inc.",Immobilien,11290000000.0
+NXT,Nextpower Inc.,Technologie,11290000000.0
+ALKS,Alkermes plc,Gesundheit,11250000000.0
+QXO,"QXO, Inc.",Industrie,11240000000.0
+GME,GameStop Corp.,Zyklischer Konsum,11220000000.0
+PCOR,"Procore Technologies, Inc.",Technologie,11210000000.0
+RRC,Range Resources Corporation,Energie,11200000000.0
+EQX,Equinox Gold Corp.,Grundstoffe,11130000000.0
+GRAB,Grab Holdings Limited,Technologie,11100000000.0
+JKHY,"Jack Henry & Associates, Inc.",Finanzen,11060000000.0
+COO,"The Cooper Companies, Inc.",Gesundheit,11060000000.0
+FMS,Fresenius Medical Care AG,Gesundheit,11060000000.0
+IT,"Gartner, Inc.",Technologie,11060000000.0
+EVR,Evercore Inc.,Finanzen,11000000000.0
+GWRE,"Guidewire Software, Inc.",Technologie,10990000000.0
+FDS,FactSet Research Systems Inc.,Finanzen,10940000000.0
+EGP,"EastGroup Properties, Inc.",Immobilien,10910000000.0
+WSO,"Watsco, Inc.",Industrie,10890000000.0
+PAYC,"Paycom Software, Inc.",Technologie,10880000000.0
+ASTS,"AST SpaceMobile, Inc.",Technologie,10860000000.0
+GL,Globe Life Inc.,Finanzen,10780000000.0
+MOG.A,Moog Inc.,Industrie,10740000000.0
+AIT,"Applied Industrial Technologies, Inc.",Industrie,10740000000.0
+MAAS,Maase Inc.,Technologie,10740000000.0
+FLS,Flowserve Corporation,Industrie,10730000000.0
+LLYVA,"Liberty Live Holdings, Inc.",Kommunikation,10670000000.0
+HNGE,"Hinge Health, Inc.",Gesundheit,10670000000.0
+PNR,Pentair plc,Industrie,10630000000.0
+GMED,"Globus Medical, Inc.",Gesundheit,10620000000.0
+DKS,"DICK'S Sporting Goods, Inc.",Zyklischer Konsum,10590000000.0
+MDGL,"Madrigal Pharmaceuticals, Inc.",Gesundheit,10590000000.0
+CHWY,"Chewy, Inc.",Zyklischer Konsum,10550000000.0
+R,"Ryder System, Inc.",Industrie,10550000000.0
+SUZ,Suzano S.A.,Grundstoffe,10550000000.0
+AR,Antero Resources Corporation,Energie,10510000000.0
+SMTC,Semtech Corporation,Technologie,10510000000.0
+AGNC,AGNC Investment Corp.,Immobilien,10500000000.0
+OGE,OGE Energy Corp.,Versorger,10490000000.0
+HZN,Bright Horizon Energy Corporation,Versorger,10490000000.0
+ACM,AECOM,Industrie,10470000000.0
+TX,Ternium S.A.,Grundstoffe,10470000000.0
+KRYS,"Krystal Biotech, Inc.",Gesundheit,10460000000.0
+DVA,DaVita Inc.,Gesundheit,10390000000.0
+LULU,lululemon athletica inc.,Zyklischer Konsum,10380000000.0
+ALGN,"Align Technology, Inc.",Gesundheit,10380000000.0
+CPT,Camden Property Trust,Immobilien,10350000000.0
+ALSN,"Allison Transmission Holdings, Inc.",Zyklischer Konsum,10320000000.0
+UHAL,U-Haul Holding Company,Industrie,10320000000.0
+HRL,Hormel Foods Corporation,Basiskonsum,10310000000.0
+PSO,Pearson plc,Kommunikation,10300000000.0
+SCI,Service Corporation International,Zyklischer Konsum,10300000000.0
+CTRE,"CareTrust REIT, Inc.",Immobilien,10270000000.0
+AM,Antero Midstream Corporation,Energie,10250000000.0
+LTH,"Life Time Group Holdings, Inc.",Zyklischer Konsum,10240000000.0
+DECK,Deckers Outdoor Corporation,Zyklischer Konsum,10190000000.0
+DCI,"Donaldson Company, Inc.",Industrie,10180000000.0
+SNAP,Snap Inc.,Kommunikation,10100000000.0
+RMBS,Rambus Inc.,Technologie,10100000000.0
+OC,Owens Corning,Industrie,10090000000.0
+QGEN,Qiagen N.V.,Gesundheit,10080000000.0
+DRS,"Leonardo DRS, Inc.",Industrie,10060000000.0
+BWA,BorgWarner Inc.,Zyklischer Konsum,10040000000.0
+SYRE,"Spyre Therapeutics, Inc.",Gesundheit,10040000000.0
+STN,Stantec Inc.,Industrie,10020000000.0
+PAYP,PayPay Corporation,Technologie,10000000000.0
+LFUS,"Littelfuse, Inc.",Technologie,10000000000.0
+PODD,Insulet Corporation,Gesundheit,9980000000.0
+PTGX,"Protagonist Therapeutics, Inc.",Gesundheit,9950000000.0
+CUBE,CubeSmart,Immobilien,9940000000.0
+IAG,IAMGOLD Corporation,Grundstoffe,9910000000.0
+ZETA,Zeta Global Holdings Corp.,Technologie,9900000000.0
+MTCH,"Match Group, Inc.",Kommunikation,9850000000.0
+DOCN,"DigitalOcean Holdings, Inc.",Technologie,9770000000.0
+ALB,Albemarle Corporation,Grundstoffe,9760000000.0
+SF,Stifel Financial Corp.,Finanzen,9700000000.0
+FHN,First Horizon Corporation,Finanzen,9670000000.0
+ADC,Agree Realty Corporation,Immobilien,9650000000.0
+KNX,Knight-Swift Transportation Holdings Inc.,Industrie,9620000000.0
+KNTK,Kinetik Holdings Inc.,Energie,9600000000.0
+ONON,On Holding AG,Zyklischer Konsum,9580000000.0
+HSIC,"Henry Schein, Inc.",Gesundheit,9560000000.0
+AVTR,"Avantor, Inc.",Gesundheit,9550000000.0
+FRT,Federal Realty Investment Trust,Immobilien,9550000000.0
+CAE,CAE Inc.,Industrie,9510000000.0
+BIO,"Bio-Rad Laboratories, Inc.",Gesundheit,9500000000.0
+AMG,"Affiliated Managers Group, Inc.",Finanzen,9490000000.0
+AA,Alcoa Corporation,Grundstoffe,9470000000.0
+JEF,Jefferies Financial Group Inc.,Finanzen,9450000000.0
+YMM,Full Truck Alliance Co. Ltd.,Technologie,9440000000.0
+PRAX,"Praxis Precision Medicines, Inc.",Gesundheit,9390000000.0
+SARO,"StandardAero, Inc.",Industrie,9350000000.0
+HMY,Harmony Gold Mining Company Limited,Grundstoffe,9330000000.0
+TXG,"10x Genomics, Inc.",Gesundheit,9320000000.0
+PCTY,Paylocity Holding Corporation,Technologie,9310000000.0
+AYI,Acuity Inc.,Industrie,9240000000.0
+SANM,Sanmina Corporation,Technologie,9240000000.0
+XPEV,XPeng Inc.,Zyklischer Konsum,9230000000.0
+TGTX,"TG Therapeutics, Inc.",Gesundheit,9230000000.0
+NVMI,Nova Ltd.,Technologie,9200000000.0
+TIMB,TIM S.A.,Kommunikation,9190000000.0
+KNSL,"Kinsale Capital Group, Inc.",Finanzen,9180000000.0
+ORI,Old Republic International Corporation,Finanzen,9170000000.0
+SUN,Sunoco LP,Energie,9160000000.0
+FIVE,"Five Below, Inc.",Zyklischer Konsum,9140000000.0
+EAT,"Brinker International, Inc.",Zyklischer Konsum,9130000000.0
+BRX,Brixmor Property Group Inc.,Immobilien,9130000000.0
+ORKA,"Oruka Therapeutics, Inc.",Gesundheit,9110000000.0
+STLA,Stellantis N.V.,Zyklischer Konsum,9080000000.0
+BRKR,Bruker Corporation,Gesundheit,9010000000.0
+RAL,Ralliant Corporation,Technologie,8940000000.0
+STRL,"Sterling Infrastructure, Inc.",Industrie,8930000000.0
+HLI,"Houlihan Lokey, Inc.",Finanzen,8920000000.0
+WTFC,Wintrust Financial Corporation,Finanzen,8870000000.0
+TTEK,"Tetra Tech, Inc.",Industrie,8870000000.0
+AEIS,"Advanced Energy Industries, Inc.",Industrie,8860000000.0
+RHP,"Ryman Hospitality Properties, Inc.",Immobilien,8850000000.0
+ARW,"Arrow Electronics, Inc.",Technologie,8850000000.0
+RYTM,"Rhythm Pharmaceuticals, Inc.",Gesundheit,8840000000.0
+CORT,Corcept Therapeutics Incorporated,Gesundheit,8830000000.0
+DKNG,DraftKings Inc.,Zyklischer Konsum,8820000000.0
+GTLB,GitLab Inc.,Technologie,8820000000.0
+MUSA,Murphy USA Inc.,Zyklischer Konsum,8790000000.0
+UMBF,UMB Financial Corporation,Finanzen,8790000000.0
+ATR,"AptarGroup, Inc.",Gesundheit,8650000000.0
+SAIA,"Saia, Inc.",Industrie,8640000000.0
+NAVN,"Navan, Inc.",Technologie,8640000000.0
+ALV,"Autoliv, Inc.",Zyklischer Konsum,8630000000.0
+CELH,"Celsius Holdings, Inc.",Basiskonsum,8610000000.0
+TTC,The Toro Company,Industrie,8590000000.0
+BMNR,"Bitmine Immersion Technologies, Inc.",Finanzen,8580000000.0
+OSK,Oshkosh Corporation,Industrie,8580000000.0
+SSB,SouthState Bank Corporation,Finanzen,8539999999.999999
+KMX,"CarMax, Inc.",Zyklischer Konsum,8520000000.0
+VSAT,"Viasat, Inc.",Technologie,8480000000.0
+NCLH,Norwegian Cruise Line Holdings Ltd.,Zyklischer Konsum,8470000000.000001
+XP,XP Inc.,Finanzen,8470000000.000001
+WMS,"Advanced Drainage Systems, Inc.",Industrie,8470000000.000001
+KT,KT Corporation,Kommunikation,8460000000.000001
+HQY,"HealthEquity, Inc.",Gesundheit,8449999999.999999
+MGM,MGM Resorts International,Zyklischer Konsum,8420000000.0
+MORN,"Morningstar, Inc.",Finanzen,8380000000.000001
+LEVI,Levi Strauss & Co.,Zyklischer Konsum,8350000000.0
+TWST,Twist Bioscience Corporation,Gesundheit,8330000000.0
+QLYS,"Qualys, Inc.",Technologie,8300000000.000001
+REXR,"Rexford Industrial Realty, Inc.",Immobilien,8289999999.999999
+KNSA,"Kiniksa Pharmaceuticals International, plc",Gesundheit,8279999999.999999
+AOS,A. O. Smith Corporation,Industrie,8279999999.999999
+ONTO,Onto Innovation Inc.,Technologie,8279999999.999999
+HBM,Hudbay Minerals Inc.,Grundstoffe,8270000000.0
+ESTC,Elastic N.V.,Technologie,8260000000.0
+PACS,"PACS Group, Inc.",Gesundheit,8230000000.0
+VIAV,Viavi Solutions Inc.,Technologie,8230000000.0
+CGNX,Cognex Corporation,Technologie,8210000000.000001

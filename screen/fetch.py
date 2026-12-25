@@ -44,7 +44,7 @@ V = r"(-?\$?-?[\d,]*\.?\d+[KMBT]?%?|n/a)"
 def parse(t):
     s, f = text(t, "statistics"), text(t, "forecast")
     r = {"ticker": t}
-    m = re.search(r"Alerts Compare ([\d,.]+) [+-][\d,.]+ \([+-]?[\d.]+%\) (?:At close: )?(\w{3} \d+, \d{4})", s)
+    m = re.search(r"Alerts Compare ([\d,.]+) [+-]?[\d,.]+ \([+-]?[\d.]+%\) (?:At close: )?(\w{3} \d+, \d{4})", s)
     r["price"], r["asof"] = (n(m[1]), m[2]) if m else (None, "")
     for k, p in {"mcap": r"Market Cap ([\d.]+[MBT]) Enterprise", "ev_ebitda": rf"EV / EBITDA {V} EV / EBIT", "pe_fwd_site": rf"Forward PE {V} PS Ratio",
                  "pe_ttm": rf"PE Ratio {V} Forward PE", "fcf_yield": rf"FCF Yield {V}", "roe": rf"Return on Equity \(ROE\) {V}", "roic": rf"\(ROIC\) {V}",
@@ -54,7 +54,7 @@ def parse(t):
         r[k] = f1(p, s)
     m = re.search(r"Analyst Consensus:? (Strong Buy|Buy|Hold|Sell|Strong Sell)", s + f); r["consensus"] = m[1] if m else ""
     def pair(lab):
-        m = re.search(rf"{lab} This Year {V} from {V}.*?{lab} Next Year {V} from {V}", f)
+        m = re.search(rf"{lab} This Year {V}(?: from {V})?.*?{lab} Next Year {V} from {V}", f)
         return (n(m[2]), n(m[1]), n(m[3])) if m else (None,) * 3
     e0, e1, e2 = pair("EPS"); v0, v1, v2 = pair("Revenue")
     fy = re.search(r"Fiscal Year ((?:FY \d{4}E? )+)Period Ending ((?:\w{3} \d+, \d{4} )+)", f)
@@ -65,15 +65,16 @@ def parse(t):
             end = dt.datetime.strptime(est[0], "%b %d, %Y").date()
             if end.day <= 7: end = end.replace(day=1) - dt.timedelta(days=1)
     r["fy_end"], r["e0"], r["e1"], r["e2"] = end, e0, e1, e2
-    if end and None not in (e0, e1, e2):
+    if end and None not in (e1, e2) and (e0 is not None or end.year == 2026):
         w = end.month / 12
         def cal(a0, a1, a2):
             if end.year == 2026: return (a1, a2)                      # KJ26, KJ27 (GJ endet ~Dez)
             return (w * a0 + (1 - w) * a1, w * a1 + (1 - w) * a2)     # GJ endet 2027
         c26, c27 = cal(e0, e1, e2)
-        if None not in (v0, v1, v2):
+        if None not in (v1, v2) and (v0 is not None or end.year == 2026):
             u26, u27 = cal(v0, v1, v2); r["rev_growth"] = round(100 * (u27 / u26 - 1), 2)
         if c26 and c26 > 0: r["eps_growth"] = round(100 * (c27 / c26 - 1), 2)
+        elif e0 and e0 > 0 and c27 > 0: r["eps_growth"] = round(100 * ((c27 / e0) ** .5 - 1), 2)   # Verlust 2026: Wachstum p.a. ueber 2 Jahre
         # KGV der Prognosetabelle gilt fuer e1 (Waehrung/ADR umgerechnet) -> auf KJ27 skalieren
         m = re.search(r"Forward PE ((?:-?[\d,.]+ |- )+)", f[f.find("Fiscal Year FY"):])
         pe1 = n(m[1].split()[-1]) if m else None
